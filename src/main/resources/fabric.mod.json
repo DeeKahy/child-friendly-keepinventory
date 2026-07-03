@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "child_friendly_keepinventory",
+	"version": "${version}",
+	"name": "Child Friendly Keep Inventory",
+	"description": "Per-player keepInventory, controlled entirely by operators. Overrides the vanilla keepInventory gamerule for players: each player's own setting (or the configured default) decides whether they keep items and XP on death, regardless of the gamerule.",
+	"authors": [
+		"deekahy"
+	],
+	"contact": {},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.childfriendly.keepinventory.ChildFriendlyKeepInventory"
+		]
+	},
+	"mixins": [
+		"child_friendly_keepinventory.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
